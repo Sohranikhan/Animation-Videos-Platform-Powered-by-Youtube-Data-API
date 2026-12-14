@@ -1,127 +1,137 @@
-# 🎬 Animation Videos Platform
+# Animation Videos Platform
 
-A modern animation video platform powered by the **YouTube Data API**, built to provide an organized and engaging way to discover, browse, and manage animation movies and videos.
+A web-based animation video discovery platform built with **Next.js, React, TypeScript, Tailwind CSS, Supabase, PostgreSQL, and the YouTube Data API**.
 
-The platform includes a complete **authentication system and admin dashboard**, allowing authorized administrators to manage the movie catalogue with full CRUD functionality.
+The platform allows users to explore animation videos, browse content, and access a structured video catalogue. It also includes authentication and an admin dashboard for managing platform content.
 
-## ✨ Features
+## Explore ProAIKit Tools
 
-### 🎥 Animation Movie Platform
+Looking for useful tools for video playback, downloading, studying, writing, and productivity? Explore these free online tools from [ProAIKit](https://proaikit.com/).
 
-* Browse animation movies and videos
-* Search and discover animation content
-* YouTube video integration
-* Dynamic thumbnails and metadata
-* Movie details pages
-* Featured movie/content support
-* Responsive design for desktop, tablet, and mobile
-* Modern and user-friendly interface
+### YouTube Watching and Video Tools
 
-### 🔐 Authentication
+- **[Cookie-Free YouTube Video Player](https://proaikit.com/cookie-free-youtube-video-player/)** - Watch and embed YouTube videos using a privacy-focused player that delays loading YouTube resources until visitor interaction.
+- [YouTube Video Downloader](https://proaikit.com/youtube-video-downloader/) - Online YouTube video downloading tool.
+- [Instagram Video Downloader](https://proaikit.com/downloader/instagram-video-downloader/) - Download Instagram videos.
+- [TikTok Video Downloader](https://proaikit.com/downloader/tiktok-video-downloader/) - Download TikTok videos.
+- [Facebook Video Downloader](https://proaikit.com/downloader/facebook-video-downloader/) - Download Facebook videos.
+- [Twitter Video Downloader](https://proaikit.com/downloader/twitter-video-downloader/) - Download videos from Twitter.
 
-* Secure user authentication
-* Login and registration
-* Protected admin routes
-* Admin-only dashboard access
-* Session-based authentication
-* Authorization checks for administrative actions
+### AI Writing and Content Tools
 
-### 🛠️ Admin Dashboard
+- [AI Essay Writer](https://proaikit.com/tools/ai-essay-writer/)
+- [AI Assignment Generator](https://proaikit.com/tools/ai-assignment-generator/)
+- [AI Paraphraser](https://proaikit.com/tools/ai-paraphraser/)
+- [Grammar Checker](https://proaikit.com/tools/grammar-checker/)
+- [AI Summarizer](https://proaikit.com/tools/summarizer/)
+- [Citation Generator](https://proaikit.com/tools/citation-generator/)
+- [Thesis Statement Generator](https://proaikit.com/tools/thesis-statement/)
+- [AI Cover Letter Writer](https://proaikit.com/tools/ai-cover-letter/)
+- [Email Writer](https://proaikit.com/tools/email-writer/)
+- [Research Outline Generator](https://proaikit.com/tools/research-outline/)
+- [Literature Review Generator](https://proaikit.com/tools/literature-review/)
+- [AI Abstract Writer](https://proaikit.com/tools/ai-abstract-writer/)
+- [AI Speech Writer](https://proaikit.com/tools/ai-speech-writer/)
+- [Debate Arguments Generator](https://proaikit.com/tools/debate-arguments/)
+- [Poem Generator](https://proaikit.com/tools/poem-generator/)
+- [Word Count Booster](https://proaikit.com/tools/word-count-booster/)
+- [Plagiarism Rewriter](https://proaikit.com/tools/plagiarism-rewriter/)
 
-Administrators can manage the entire movie catalogue from a dedicated dashboard.
+### Study and Education Tools
 
-* ➕ Add new movies
-* ✏️ Edit existing movies
-* 🔄 Update movie information
-* 🗑️ Delete movies
-* ⭐ Manage featured movies
-* 🎬 Manage YouTube video IDs
-* 🖼️ Manage movie thumbnails
-* 📝 Update descriptions and metadata
-* 📊 View and manage the movie catalogue
+- [Study Notes Generator](https://proaikit.com/tools/study-notes/)
+- [Flashcard Generator](https://proaikit.com/tools/flashcard-generator/)
+- [Homework Helper](https://proaikit.com/tools/homework-helper/)
+- [AI Math Solver](https://proaikit.com/tools/ai-math-solver/)
+- [AI Code Explainer](https://proaikit.com/tools/ai-code-explainer/)
+- [MCQ Practice](https://proaikit.com/tools/mcq-practice/)
+- [Exam Paper Generator](https://proaikit.com/tools/exam-paper-generator/)
+- [Exam Answer Evaluator](https://proaikit.com/tools/exam-answer-evaluator/)
+- [Exam Revision Planner](https://proaikit.com/tools/exam-revision-planner/)
 
-### 📺 YouTube Data API
+### Other Useful Tools
 
-The platform integrates with the **YouTube Data API** to work with YouTube video content and metadata.
+- [Base44 Code Exporter](https://proaikit.com/base44-code-exporter/)
 
-It can use YouTube data such as:
+Explore the complete collection at [ProAIKit.com](https://proaikit.com/).
 
-* Video titles
-* Video IDs
-* Descriptions
-* Thumbnails
-* Channel information
-* Publication dates
-* YouTube video URLs
+---
 
-Videos are hosted and served by YouTube rather than being stored directly on the platform.
+## Project Overview
 
-## 🧑‍💻 Technology Stack
+The Animation Videos Platform is designed to provide an organised experience for discovering and watching animation-related videos.
 
-* **Next.js**
-* **React**
-* **TypeScript**
-* **Tailwind CSS**
-* **Supabase**
-* **YouTube Data API**
-* **PostgreSQL**
-* **JavaScript / TypeScript**
+It combines a modern frontend with Supabase-powered backend services and YouTube API integration.
 
-## 📁 Project Structure
+## Features
 
-```text
-Animation-Videos-Platform/
-├── app/
-│   ├── admin/
-│   ├── login/
-│   ├── register/
-│   └── ...
-├── components/
-├── lib/
-├── public/
-├── styles/
-├── types/
-├── .env.local
-├── package.json
-├── tailwind.config.ts
-└── tsconfig.json
-```
+- Browse animation videos.
+- Retrieve video information using the YouTube Data API.
+- User authentication.
+- Admin dashboard.
+- Video and content management.
+- Database-backed content storage.
+- Responsive user interface.
+- Modern frontend architecture.
 
-> The exact structure may vary depending on the current project implementation.
+## Technology Stack
 
-## ⚙️ Getting Started
+| Technology | Purpose |
+|---|---|
+| Next.js | React framework |
+| React | User interface |
+| TypeScript | Type safety |
+| Tailwind CSS | Styling |
+| Supabase | Backend services |
+| PostgreSQL | Database |
+| YouTube Data API | Video data integration |
 
-### 1. Clone the repository
+## Project Structure
+
+The application follows a modular Next.js architecture. Its main areas include:
+
+- Frontend pages and components
+- Authentication
+- Admin dashboard
+- Supabase integration
+- Database operations
+- YouTube API integration
+
+## Getting Started
+
+### Prerequisites
+
+Make sure you have installed:
+
+- Node.js
+- npm
+- Git
+- A Supabase project
+- A YouTube Data API key
+
+### Installation
+
+Clone the repository:
 
 ```bash
-git clone https://github.com/Sohranikhan/Animation-Videos-Platform-Powered-by-Youtube-Data-API.git
+git clone https://github.com/Sohranikhan/Animation-Videos-Platform-Powered-by-YouTube-Data-API.git
 ```
 
 Navigate into the project:
 
 ```bash
-cd Animation-Videos-Platform-Powered-by-Youtube-Data-API
+cd Animation-Videos-Platform-Powered-by-YouTube-Data-API
 ```
 
-### 2. Install dependencies
+Install dependencies:
 
 ```bash
 npm install
 ```
 
-Or with other package managers:
+### Environment Variables
 
-```bash
-yarn install
-```
-
-```bash
-pnpm install
-```
-
-### 3. Configure environment variables
-
-Create a `.env.local` file:
+Create a `.env.local` file in the project root and configure the environment variables required by your Supabase and YouTube API integrations.
 
 ```env
 NEXT_PUBLIC_SUPABASE_URL=your_supabase_url
@@ -129,128 +139,39 @@ NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
 YOUTUBE_API_KEY=your_youtube_api_key
 ```
 
-Replace the values with your actual credentials.
+Use the variable names expected by your project configuration if they differ.
 
-**Never commit `.env.local` or API keys to GitHub.**
-
-### 4. Run the development server
+### Run Development Server
 
 ```bash
 npm run dev
 ```
 
-Open:
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-```text
-http://localhost:3000
-```
+## API Integration
 
-## 🔑 Admin Dashboard
+The platform uses the YouTube Data API to retrieve video-related information.
 
-After authentication, authorized administrators can access the admin dashboard to manage the animation movie catalogue.
+Supabase provides backend infrastructure, authentication, and PostgreSQL database functionality.
 
-The dashboard supports:
+## Contributing
 
-```text
-Create
-Read
-Update
-Delete
-```
+Contributions are welcome.
 
-for movie records.
+1. Fork the repository.
+2. Create a feature branch.
+3. Make your changes.
+4. Commit your changes.
+5. Open a pull request.
 
-A typical movie record can contain information such as:
+## Useful Resources
 
-```text
-Title
-Description
-Thumbnail
-YouTube Video ID
-Genre
-Release Date
-Featured Status
-Rating
-```
+- [ProAIKit - Online AI Tools](https://proaikit.com/)
+- [Cookie-Free YouTube Player](https://proaikit.com/cookie-free-youtube-video-player/)
+- [YouTube Video Downloader](https://proaikit.com/youtube-video-downloader/)
+- [ProAIKit Pricing](https://proaikit.com/pricing/)
 
-Only authorized users should be able to access administrative functionality.
+## License
 
-## 🔒 Security
-
-The project is designed with protected administrative functionality.
-
-Important security considerations include:
-
-* Protected admin routes
-* Authentication before accessing the dashboard
-* Authorization for admin actions
-* Database security policies
-* Environment variables for API credentials
-* No API keys committed to the repository
-
-If using Supabase Row Level Security, ensure appropriate policies are configured before deploying the application.
-
-## 🚀 Production Build
-
-Create a production build:
-
-```bash
-npm run build
-```
-
-Start the production server:
-
-```bash
-npm start
-```
-
-## 🎯 Project Goals
-
-The main goals of this project are to:
-
-* Build a modern animation content platform
-* Integrate YouTube Data API into a real-world application
-* Create a manageable movie catalogue
-* Implement authentication and authorization
-* Provide an admin dashboard with CRUD functionality
-* Practice modern full-stack development with Next.js and Supabase
-
-## 📌 Important Note
-
-This platform does not need to host the video files itself. YouTube is used for video hosting and playback, while the application manages and presents relevant movie/video information.
-
-Make sure your use of YouTube content and API data follows the **YouTube API Services Terms of Service** and applicable content policies.
-
-## 🤝 Contributing
-
-Contributions, suggestions, and improvements are welcome.
-
-1. Fork the repository
-2. Create a new branch
-
-```bash
-git checkout -b feature/new-feature
-```
-
-3. Make your changes
-4. Commit your changes
-
-```bash
-git commit -m "Add new feature"
-```
-
-5. Push the branch
-
-```bash
-git push origin feature/new-feature
-```
-
-6. Open a Pull Request
-
-## 📄 License
-
-This project is intended for educational and development purposes. Add or update the license according to how you plan to distribute the project.
-
----
-
-⭐ If you find this project useful, consider giving the repository a star!
+Refer to the repository's license file for usage and distribution terms.
